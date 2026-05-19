@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="renderer" content="webkit" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>税费诉求</title>
+    <style>
+      .load-root {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        z-index: 9999;
+        text-align: center;
+        display: flex;
+        justify-items: center;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .load-effect {
+        width: 100px;
+        height: 100px;
+        position: relative;
+        margin: 20px auto;
+      }
+      .load-effect span {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #409eff;
+        position: absolute;
+        animation: load 1.04s ease infinite;
+      }
+      @keyframes load {
+        0% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0.2;
+        }
+      }
+      .load-effect span:nth-child(1) {
+        left: 0;
+        top: 50%;
+        margin-top: -8px;
+        animation-delay: 0.13s;
+      }
+      .load-effect span:nth-child(2) {
+        left: 14px;
+        top: 14px;
+        animation-delay: 0.26s;
+      }
+      .load-effect span:nth-child(3) {
+        left: 50%;
+        top: 0;
+        margin-left: -8px;
+        animation-delay: 0.39s;
+      }
+      .load-effect span:nth-child(4) {
+        top: 14px;
+        right: 14px;
+        animation-delay: 0.52s;
+      }
+      .load-effect span:nth-child(5) {
+        right: 0;
+        top: 50%;
+        margin-top: -8px;
+        animation-delay: 0.65s;
+      }
+      .load-effect span:nth-child(6) {
+        right: 14px;
+        bottom: 14px;
+        animation-delay: 0.78s;
+      }
+      .load-effect span:nth-child(7) {
+        bottom: 0;
+        left: 50%;
+        margin-left: -8px;
+        animation-delay: 0.91s;
+      }
+      .load-effect span:nth-child(8) {
+        bottom: 14px;
+        left: 14px;
+        animation-delay: 1.04s;
+      }
+
+      .load-text {
+        font-size: 14px;
+        color: #409eff;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>抱歉，您的浏览器不支持JavaScript！</noscript>
+    <div id="app">
+      <div class="load-root">
+        <div class="load-effect">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <span class="load-text">资源加载中，请稍候</span>
+      </div>
+    </div>
+    <script>
+      function getBrowserName() {
+        var userAgent = navigator.userAgent;
+        if (userAgent.indexOf("Opera") > -1 || userAgent.indexOf("OPR") > -1) {
+          return "Opera";
+        } else if (
+          userAgent.indexOf("compatible") > -1 &&
+          userAgent.indexOf("MSIE") > -1
+        ) {
+          return "IE";
+        } else if (userAgent.indexOf("Edge") > -1) {
+          return "Edge";
+        } else if (userAgent.indexOf("Firefox") > -1) {
+          return "Firefox";
+        } else if (
+          userAgent.indexOf("Safari") > -1 &&
+          userAgent.indexOf("Chrome") == -1
+        ) {
+          return "Safari";
+        } else if (
+          userAgent.indexOf("Chrome") > -1 &&
+          userAgent.indexOf("Safari") > -1
+        ) {
+          return "Chrome";
+        } else if (!!window.ActiveXObject || "ActiveXObject" in window) {
+          return "IE>=11";
+        } else {
+          return "Unkonwn";
+        }
+      }
+      window.onload = function () {
+        const browserName = getBrowserName();
+        if (browserName.indexOf("IE") > -1) {
+          window.location.href = "/browser.html";
+        }
+      };
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

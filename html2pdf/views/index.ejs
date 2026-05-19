@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML to PDF Converter</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        padding: 40px;
+        width: 100%;
+        max-width: 600px;
+        text-align: center;
+      }
+
+      h1 {
+        color: #2c3e50;
+        margin-bottom: 20px;
+        font-size: 24px;
+      }
+
+      p {
+        color: #7f8c8d;
+        margin-bottom: 30px;
+      }
+
+      .upload-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .file-input-container {
+        position: relative;
+        border: 2px dashed #3498db;
+        border-radius: 8px;
+        padding: 40px 20px;
+        transition: all 0.3s ease;
+      }
+
+      .file-input-container:hover {
+        border-color: #2980b9;
+        background: #f8f9fa;
+      }
+
+      .file-input {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+      }
+
+      .file-input-label {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+      }
+
+      .icon {
+        font-size: 48px;
+        color: #3498db;
+      }
+
+      .btn {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+
+      .btn:hover {
+        background: #2980b9;
+        transform: translateY(-2px);
+      }
+
+      .btn:active {
+        transform: translateY(0);
+      }
+
+      .features {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+      }
+
+      .features h3 {
+        margin-bottom: 15px;
+        color: #2c3e50;
+      }
+
+      .feature-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #7f8c8d;
+      }
+
+      .feature-icon {
+        color: #27ae60;
+        font-size: 18px;
+      }
+
+      .api-info {
+        margin-top: 30px;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 8px;
+        text-align: left;
+      }
+
+      .api-info h3 {
+        margin-bottom: 10px;
+        color: #2c3e50;
+      }
+
+      .api-info code {
+        background: #e9ecef;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-family: "Courier New", Courier, monospace;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          margin: 20px;
+          padding: 30px 20px;
+        }
+
+        h1 {
+          font-size: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <form
+        action="/convert"
+        method="POST"
+        enctype="multipart/form-data"
+        class="upload-form"
+      >
+        <div class="file-input-container">
+          <input
+            type="file"
+            name="htmlFile"
+            id="htmlFile"
+            class="file-input"
+            accept=".html"
+            required
+          />
+          <label for="htmlFile" class="file-input-label">
+            <div class="icon">📁</div>
+            <span>Click or drag file to this area</span>
+            <small>Support .html files only (max 10MB)</small>
+          </label>
+        </div>
+        <button type="submit" class="btn">Convert to PDF 📄</button>
+      </form>
+
+      <div class="features">
+        <h3>✨ Features</h3>
+        <ul class="feature-list">
+          <li class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Preserves all CSS styles and formatting</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Supports Chinese and other Unicode characters</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Standard A4 page size</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Automatic page breaks without text truncation</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Fast and reliable conversion</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="api-info">
+        <h3>🚀 API Endpoint</h3>
+        <p>You can also use the API for programmatic conversion:</p>
+        <p><strong>POST</strong> <code>/api/convert</code></p>
+        <p>Send HTML content as plain text in the request body</p>
+      </div>
+    </div>
+
+    <script>
+      // File input preview
+      const fileInput = document.getElementById("htmlFile");
+      const fileInputLabel = document.querySelector(".file-input-label span");
+
+      fileInput.addEventListener("change", function (e) {
+        if (e.target.files.length > 0) {
+          fileInputLabel.textContent = `Selected: ${e.target.files[0].name}`;
+        } else {
+          fileInputLabel.textContent = "Click or drag file to this area";
+        }
+      });
+
+      // Drag and drop functionality
+      const fileInputContainer = document.querySelector(
+        ".file-input-container"
+      );
+
+      fileInputContainer.addEventListener("dragover", function (e) {
+        e.preventDefault();
+        this.style.borderColor = "#2980b9";
+        this.style.background = "#f8f9fa";
+      });
+
+      fileInputContainer.addEventListener("dragleave", function (e) {
+        e.preventDefault();
+        this.style.borderColor = "#3498db";
+        this.style.background = "white";
+      });
+
+      fileInputContainer.addEventListener("drop", function (e) {
+        e.preventDefault();
+        this.style.borderColor = "#3498db";
+        this.style.background = "white";
+
+        if (e.dataTransfer.files.length > 0) {
+          fileInput.files = e.dataTransfer.files;
+          fileInputLabel.textContent = `Selected: ${e.dataTransfer.files[0].name}`;
+        }
+      });
+    </script>
+  </body>
+</html>

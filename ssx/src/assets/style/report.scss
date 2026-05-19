@@ -1,0 +1,277 @@
+.marked-reasoning {
+  font-family: "Microsoft YaHei";
+  font-size: 14px !important;
+  line-height: 24px;
+  color: #999;
+  &.styled {
+    p {
+      text-indent: 2em;
+      margin: 0 0 0.4em 0;
+    }
+  }
+}
+.app-marked-error {
+  color: #f44;
+  min-height: 200px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  div {
+    line-height: 32px;
+    text-align: left;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+}
+.app-report-core {
+  font-family: "FangSong", "仿宋", "STFangsong", serif;
+  h1 {
+    font-family: "SimSun", "宋体", "STSong", serif;
+  }
+  h2 {
+    font-family: "SimHei", "黑体", "Microsoft YaHei", sans-serif;
+  }
+  h3 {
+    font-family: "KaiTi", "楷体", "STKaiti", serif;
+  }
+  h4 {
+    font-family: "FangSong", "仿宋", "STFangsong", serif;
+  }
+  h5 {
+    font-family: "FangSong", "仿宋", "STFangsong", serif;
+  }
+  h6 {
+    font-family: "FangSong", "仿宋", "STFangsong", serif;
+  }
+  table {
+    font-family: "FangSong", "仿宋", "STFangsong", serif;
+  }
+}
+
+.app-marked {
+  font-size: 14px;
+  line-height: 26px;
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+    th {
+      word-break: keep-all;
+    }
+  }
+  blockquote {
+    margin-top: 1em;
+    margin-right: 0;
+    margin-bottom: 1em;
+    margin-left: 0;
+    border-left: 4px solid #eee;
+    padding: 1em;
+    background-color: #f9f9f9;
+  }
+}
+
+.app-report-core .app-marked {
+  font-size: 21px;
+  line-height: 1.7;
+  color: #000000;
+  /* 段落 */
+  p {
+    text-indent: 2em;
+    margin: 0 0 0.4em 0;
+  }
+
+  /* 公文大标题（对应h1）——二号小标宋 */
+  h1 {
+    font-weight: bold;
+    font-size: 29px;
+    line-height: 1.4;
+    text-align: center;
+    margin: 0 0 1.2em;
+    page-break-after: avoid;
+  }
+
+  /* 第一层标题（对应h2）——黑体，三号 */
+  h2 {
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 1.7;
+    margin: 0.6em 0 0.6em;
+    text-indent: 0;
+  }
+
+  /* 第二层标题（对应h3）——楷体，三号 */
+  h3 {
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 1.7;
+    margin: 0.4em 0 0.4em;
+  }
+
+  /* 第三、四层标题（对应h4, h5, h6）——仿宋，三号 */
+  h4,
+  h5,
+  h6 {
+    font-family: inherit;
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 1.7;
+    margin: 0.2em 0 0.2em;
+  }
+  ul,
+  ol {
+    font-family: inherit;
+    font-size: 21px;
+    line-height: 1.7;
+    list-style-position: outside;
+    margin-left: 40px;
+  }
+
+  li {
+    margin: 0;
+    text-indent: 0;
+    display: list-item;
+  }
+
+  ol li {
+    list-style-type: decimal;
+  }
+
+  ul li {
+    list-style-type: disc;
+  }
+
+  li + li {
+    margin-top: 0.2em;
+  }
+
+  li p {
+    text-indent: 0;
+  }
+
+  table {
+    font-size: 21px;
+    line-height: 1.7;
+  }
+}
+
+.app-report {
+  min-width: 820px;
+  max-width: 1000px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  text-align: left;
+  font-size: 21px;
+  &.no-title {
+    .app-report-items:first-child {
+      margin-top: 0;
+    }
+    .marked > *:nth-child(1) {
+      font-weight: bold !important;
+      font-size: 29px !important;
+      line-height: 1.4 !important;
+      text-align: center !important;
+      margin: 0 0 1.2em !important;
+      page-break-after: avoid !important;
+    }
+  }
+
+  &-buttons {
+    text-align: center;
+    padding: 32px 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &-tips {
+    font-style: italic;
+  }
+
+  &-center {
+    text-align: center;
+    line-height: 32px;
+  }
+
+  &-core {
+    flex: 1;
+    color: #333;
+    font-size: 21px;
+    line-height: 1.5;
+    padding: 32px 64px 0 64px;
+    overflow-y: auto;
+    border: 2px solid transparent;
+    &.editable {
+      background-color: #f9f9f9;
+      border-color: #000;
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+  &-title {
+    text-align: center;
+    font-size: 29px;
+    font-weight: bold;
+  }
+  &-subtitle {
+    text-align: center;
+    font-size: 21px;
+    margin-top: 8px;
+  }
+  &-items {
+    margin-top: 32px;
+    padding-bottom: 32px;
+  }
+
+  &-item {
+    font-weight: bold;
+    margin-bottom: 16px;
+    //大写中文 偏得多了点 减少0.4 修复下
+    &-title {
+      font-size: 21px;
+    }
+    &-content {
+      font-weight: normal;
+      font-size: 21px;
+      margin-top: 8px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+    table:not(.el-table__body, .el-table__footer, .el-table__header) {
+      width: 100%;
+      border-collapse: collapse;
+      th {
+        line-height: 48px;
+        word-break: keep-all;
+      }
+      td {
+        line-height: 32px;
+        &.text-left {
+          text-align: left;
+        }
+      }
+      th,
+      td {
+        border: 1px solid #666;
+        text-align: center;
+        padding: 6px 10px;
+      }
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

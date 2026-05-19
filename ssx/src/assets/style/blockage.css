@@ -1,0 +1,102 @@
+.blockage {
+  font-size: 15px;
+  width: 100%;
+  overflow-x: hidden;
+}
+.blockage-list {
+  margin-top: 20px;
+}
+
+.blockage-list-core {
+  display: flex;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  margin: 0 5px;
+}
+
+.block-shadow:hover {
+  box-shadow: rgba(32, 29, 94, 0.1) 0px 3px 10px 0px;
+}
+
+.blockage-list:first-child {
+  margin-top: 5px;
+}
+
+.blockage-list-title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 32px;
+  margin-bottom: 8px;
+}
+
+.blockage-list-small-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.blockage-list-minimum-title {
+  font-size: 14px;
+  line-height: 20px;
+  margin-top: 10px;
+  color: #808792;
+  display: flex;
+}
+
+.blockage-list-minimum-title-item {
+  margin-right: 60px;
+}
+
+.blockage-list-content {
+  width: 100%;
+  display: flex;
+  font-size: 16px;
+  line-height: 30px;
+  margin: 10px 0;
+}
+.blockage-list-question {
+  width: 140px;
+  display: flex;
+  flex-shrink: 0;
+}
+.blockage-list-img {
+  width: 20px;
+  height: 20px;
+  margin: 4px 8px 0 0;
+}
+.blockage-list-left {
+  flex: 1;
+}
+.blockage-list-right {
+  flex: 0 0 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.blockage-details-button {
+  background: linear-gradient(270deg, #58beff, #8090ff);
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+.blockage-details-button:hover {
+  opacity: 0.8;
+}
+.blockage-list-1 {
+  margin: 20px 10px;
+  border-radius: 5px;
+  background-color: #fff;
+  display: flex;
+  box-shadow: rgba(32, 29, 94, 0.1) 0px 3px 10px 0px;
+  &:last-child {
+    margin-bottom: 10px;
+  }
+}
+.blockage-list-1:first-child {
+  margin-top: 20px;
+}

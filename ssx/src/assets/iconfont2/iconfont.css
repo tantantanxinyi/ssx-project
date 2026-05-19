@@ -1,0 +1,86 @@
+@font-face {
+  font-family: "iconfont2"; /* Project id 4847526 */
+  src: url("iconfont.woff2?t=1741167178474") format("woff2"),
+    url("iconfont.woff?t=1741167178474") format("woff"),
+    url("iconfont.ttf?t=1741167178474") format("truetype");
+}
+
+.iconfont2 {
+  font-family: "iconfont2" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-qysds:before {
+  content: "\e6c2";
+}
+
+.icon-shbxf:before {
+  content: "\e6c3";
+}
+
+.icon-hjbhs:before {
+  content: "\e6c5";
+}
+
+.icon-tdzzs:before {
+  content: "\e6c6";
+}
+
+.icon-grsds:before {
+  content: "\e6c7";
+}
+
+.icon-qs:before {
+  content: "\e6c8";
+}
+
+.icon-ccs:before {
+  content: "\e6c9";
+}
+
+.icon-fssr:before {
+  content: "\e6ca";
+}
+
+.icon-fcs:before {
+  content: "\e6cb";
+}
+
+.icon-clgzs:before {
+  content: "\e6cc";
+}
+
+.icon-cztdsys:before {
+  content: "\e6cd";
+}
+
+.icon-yhs:before {
+  content: "\e6bf";
+}
+
+.icon-gdzys:before {
+  content: "\e6be";
+}
+
+.icon-yys:before {
+  content: "\e6bd";
+}
+
+.icon-zzs:before {
+  content: "\e6bc";
+}
+
+.icon-zys:before {
+  content: "\e6c0";
+}
+
+.icon-xfs:before {
+  content: "\e6c1";
+}
+
+.icon-cswhjss:before {
+  content: "\e6bb";
+}

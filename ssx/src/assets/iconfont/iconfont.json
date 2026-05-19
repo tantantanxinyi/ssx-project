@@ -1,0 +1,205 @@
+{
+  "id": "4602640",
+  "name": "shuiwu平台",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "41162090",
+      "name": "切换",
+      "font_class": "a-zu1322",
+      "unicode": "e68c",
+      "unicode_decimal": 59020
+    },
+    {
+      "icon_id": "41011022",
+      "name": "播放",
+      "font_class": "xingzhuangjiehe2",
+      "unicode": "e68a",
+      "unicode_decimal": 59018
+    },
+    {
+      "icon_id": "41011021",
+      "name": "暂停",
+      "font_class": "bianzu",
+      "unicode": "e68b",
+      "unicode_decimal": 59019
+    },
+    {
+      "icon_id": "40968346",
+      "name": "音视频",
+      "font_class": "xingzhuangjiehe1",
+      "unicode": "e689",
+      "unicode_decimal": 59017
+    },
+    {
+      "icon_id": "40968286",
+      "name": "文档",
+      "font_class": "a-zu2",
+      "unicode": "e687",
+      "unicode_decimal": 59015
+    },
+    {
+      "icon_id": "40968287",
+      "name": "图片",
+      "font_class": "a-zu3",
+      "unicode": "e688",
+      "unicode_decimal": 59016
+    },
+    {
+      "icon_id": "40913382",
+      "name": "fayh",
+      "font_class": "a-bianzu292",
+      "unicode": "e686",
+      "unicode_decimal": 59014
+    },
+    {
+      "icon_id": "40913271",
+      "name": "delete",
+      "font_class": "a-xingzhuang2",
+      "unicode": "e681",
+      "unicode_decimal": 59009
+    },
+    {
+      "icon_id": "40913270",
+      "name": "download",
+      "font_class": "download",
+      "unicode": "e682",
+      "unicode_decimal": 59010
+    },
+    {
+      "icon_id": "40913269",
+      "name": "up",
+      "font_class": "up",
+      "unicode": "e683",
+      "unicode_decimal": 59011
+    },
+    {
+      "icon_id": "40913267",
+      "name": "down",
+      "font_class": "down",
+      "unicode": "e684",
+      "unicode_decimal": 59012
+    },
+    {
+      "icon_id": "40913268",
+      "name": "facn",
+      "font_class": "a-bianzu311",
+      "unicode": "e685",
+      "unicode_decimal": 59013
+    },
+    {
+      "icon_id": "40908053",
+      "name": "rhfxon",
+      "font_class": "a-bianzu1",
+      "unicode": "e671",
+      "unicode_decimal": 58993
+    },
+    {
+      "icon_id": "40908054",
+      "name": "yyfx",
+      "font_class": "a-bianzu3",
+      "unicode": "e672",
+      "unicode_decimal": 58994
+    },
+    {
+      "icon_id": "40908055",
+      "name": "zcfx",
+      "font_class": "a-bianzu2",
+      "unicode": "e673",
+      "unicode_decimal": 58995
+    },
+    {
+      "icon_id": "40908056",
+      "name": "bqfx",
+      "font_class": "a-bianzu5",
+      "unicode": "e674",
+      "unicode_decimal": 58996
+    },
+    {
+      "icon_id": "40908057",
+      "name": "yjjy",
+      "font_class": "a-bianzu4",
+      "unicode": "e675",
+      "unicode_decimal": 58997
+    },
+    {
+      "icon_id": "40908058",
+      "name": "gtfx",
+      "font_class": "a-bianzu6",
+      "unicode": "e676",
+      "unicode_decimal": 58998
+    },
+    {
+      "icon_id": "40908059",
+      "name": "yyfxon",
+      "font_class": "a-bianzu21",
+      "unicode": "e677",
+      "unicode_decimal": 58999
+    },
+    {
+      "icon_id": "40908060",
+      "name": "sjfxon",
+      "font_class": "a-bianzu31",
+      "unicode": "e678",
+      "unicode_decimal": 59000
+    },
+    {
+      "icon_id": "40908061",
+      "name": "dbfxon",
+      "font_class": "a-bianzu41",
+      "unicode": "e679",
+      "unicode_decimal": 59001
+    },
+    {
+      "icon_id": "40908064",
+      "name": "bqfxon",
+      "font_class": "xingzhuang",
+      "unicode": "e67a",
+      "unicode_decimal": 59002
+    },
+    {
+      "icon_id": "40908066",
+      "name": "yjjyon",
+      "font_class": "a-xingzhuangjiehe1",
+      "unicode": "e67b",
+      "unicode_decimal": 59003
+    },
+    {
+      "icon_id": "40908067",
+      "name": "gtfxon",
+      "font_class": "a-xingzhuangjiehe2",
+      "unicode": "e67c",
+      "unicode_decimal": 59004
+    },
+    {
+      "icon_id": "40908068",
+      "name": "zcfxon",
+      "font_class": "xingzhuangjiehe",
+      "unicode": "e67d",
+      "unicode_decimal": 59005
+    },
+    {
+      "icon_id": "40908599",
+      "name": "rhfx",
+      "font_class": "a-bianzu8",
+      "unicode": "e67e",
+      "unicode_decimal": 59006
+    },
+    {
+      "icon_id": "40908600",
+      "name": "sjfx",
+      "font_class": "a-bianzu71",
+      "unicode": "e67f",
+      "unicode_decimal": 59007
+    },
+    {
+      "icon_id": "40908601",
+      "name": "dbfx",
+      "font_class": "a-bianzu81",
+      "unicode": "e680",
+      "unicode_decimal": 59008
+    }
+  ]
+}

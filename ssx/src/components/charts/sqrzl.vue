@@ -1,0 +1,95 @@
+<template>
+  <app-chart-panel title="诉求人总量" :loading="loading">
+    <div class="chart-core">
+      <div class="chart-core-inner" ref="chartRef">
+        <div class="count">{{ data.count }}</div>
+        <div class="ratio">
+          <Ratio :ratio="data.ratio" />
+        </div>
+      </div>
+    </div>
+  </app-chart-panel>
+</template>
+
+<script setup>
+import { getSqrsAndHb } from "@/api/sjtj";
+import { watch, ref, nextTick } from "vue";
+import Ratio from "./ratio.vue";
+import { getData } from "@/hooks/useChartData";
+import { useChannelChange } from "@/hooks/useChannelChange";
+const emit = defineEmits(["ready"]);
+const props = defineProps({
+  params: {
+    type: Object,
+    default: () => {}
+  }
+});
+
+const data = ref({});
+const chartRef = ref();
+const loading = ref(false);
+const init = () => {
+  if (!props.params?.labels) {
+    return;
+  }
+  loading.value = true;
+  getSqrsAndHb(props.params).then((res) => {
+    data.value = res.data;
+    loading.value = false;
+    nextTick(() => {
+      emit("ready");
+    });
+  });
+};
+watch(
+  () => props.params,
+  () => {
+    init();
+  },
+  {
+    deep: true,
+    immediate: true
+  }
+);
+
+useChannelChange(init);
+
+const getChartInfo = (includeImage = true) => {
+  if (includeImage) {
+    return getData(chartRef, data);
+  } else {
+    return data.value;
+  }
+};
+defineExpose({
+  getChartInfo
+});
+</script>
+
+<style lang="scss" scoped>
+.chart-core {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &-inner {
+    height: 110px;
+    width: calc(100% - 60px);
+    padding: 10px;
+    background-color: #eefbfa;
+    border-radius: 5px;
+    .count {
+      font-size: 42px;
+      line-height: 60px;
+      height: 60px;
+      color: #41d5cd;
+      font-weight: bold;
+      text-align: center;
+    }
+    .ratio {
+      text-align: center;
+    }
+  }
+}
+</style>
